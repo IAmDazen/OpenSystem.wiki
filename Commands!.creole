@@ -1,0 +1,14 @@
+Current commands
+
+|OpenSys - Shows the Current OpenSys Version
+|fs - Filesystem Commands
+|FS MODS START
+|fs-gfs - gets free space
+|fs-gfst - gets filesystem type
+|fs-init - initialise openfs - AS OF 0.0.1.3 IS NON-FUNCTIONAL
+|fs-ls - list files and directories in current directory as well as file size and contents
+|fs-mkf - makes an empty file
+|fs-wtf - makes a not empty file
+|fs-cat - list the contents of a selected file
+|FS MODS END
+|help - list a message similar to this
