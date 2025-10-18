@@ -1,6 +1,7 @@
 Current commands
 
 |OpenSys - Shows the Current OpenSys Version
+|OpenSys-Verbose Or OpenSys-vb - Verbose OpenSys
 |fs - Filesystem Commands
 |FS MODS START
 |fs-gfs - gets free space
@@ -12,3 +13,5 @@ Current commands
 |fs-cat - list the contents of a selected file
 |FS MODS END
 |help - list a message similar to this
+|shutdown - turns off device
+|shutdown-rb - reboots device
